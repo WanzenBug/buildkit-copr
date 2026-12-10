@@ -7,8 +7,8 @@
 
 # https://github.com/moby/buildkit
 %global goipath         github.com/moby/buildkit
-%global tag             v0.35.1
-Version:                0.35.1
+%global tag             v0.35.2
+Version:                0.35.2
 
 %gometa -L -f
 
